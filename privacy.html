@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeyDesk 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 40px 22px 80px;
+    font: 16px/1.75 -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: .5px; }
+  .meta { color: #888; font-size: 13px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 36px 0 10px; padding-top: 8px; border-top: 1px solid #eee; }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+  th, td { border: 1px solid #e5e5e5; padding: 9px 12px; text-align: left; vertical-align: top; }
+  th { background: #fafafa; font-weight: 600; }
+  code { background: #f4f4f4; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+  .hl { background: #f7f7f7; border-left: 3px solid #333; padding: 12px 16px; margin: 16px 0; }
+  footer { margin-top: 48px; color: #999; font-size: 13px; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #111; }
+    h2 { border-color: #2a2a2a; }
+    th, td { border-color: #2e2e2e; }
+    th { background: #1a1a1a; }
+    code { background: #222; }
+    .hl { background: #191919; border-color: #555; }
+  }
+</style>
+</head>
+<body>
+
+<h1>KeyDesk 隐私政策</h1>
+<div class="meta">生效日期：2026 年 11 月 29 日　|　适用版本：iOS 1.0 及以后</div>
+
+<div class="hl">
+ <strong>一句话说明：</strong>KeyDesk 没有服务器、没有账号、不做统计。手机与你的 Mac 在同一局域网内直连通信，任何内容都不经过我们的服务器，我们也无法读取。
+</div>
+
+<h2>一、我们收集哪些信息</h2>
+<p><strong>我们不收集、不上传、不出售任何个人信息。</strong>具体而言：</p>
+<table>
+  <tr><th>类型</th><th>是否收集</th><th>说明</th></tr>
+  <tr><td>账号信息（手机号、邮箱、姓名）</td><td>不收集</td><td>App 无需注册登录即可使用</td></tr>
+  <tr><td>键位布局、设置项</td><td>仅存本地</td><td>保存在你的 iPhone 与 Mac 本地，不上传</td></tr>
+  <tr><td>Mac 上的操作内容、AI 会话内容</td><td>不收集</td><td>仅在局域网内传输并显示，不写入任何服务器，不保留历史</td></tr>
+  <tr><td>设备标识符（IDFA / IDFV）</td><td>不收集</td><td>不含任何广告或统计 SDK</td></tr>
+  <tr><td>崩溃日志、使用行为</td><td>不收集</td><td>未接入第三方分析服务</td></tr>
+  <tr><td>位置信息</td><td>不收集</td><td>App 不申请定位权限</td></tr>
+</table>
+
+<h2>二、需要申请的系统权限及用途</h2>
+<ul>
+  <li><strong>本地网络</strong>：用于在局域网内发现并连接你电脑上运行的 KeyDesk 桌面端。若不授权，App 无法连接电脑，这是唯一必需的权限。</li>
+  <li><strong>相机</strong>：仅在你主动选择「扫码配对」时调用，用于读取电脑端显示的配对二维码。画面不会被保存或上传。</li>
+  <li><strong>麦克风</strong>：仅在你主动按下语音输入键时调用，用于把语音转成文字发送到你自己的电脑。录音不保存、不上传。</li>
+</ul>
+<p>以上权限均为使用时才调用，你可以随时在「设置 → KeyDesk」中关闭。</p>
+
+<h2>三、数据的传输与存储</h2>
+<ul>
+  <li>手机与电脑之间的通信采用点对点直连（局域网 WebSocket），配对时通过密钥校验，不对公网开放。</li>
+  <li>我们<strong>没有</strong>中转服务器，因此不存在「数据存放在我们这里」的情形。</li>
+  <li>App 不保留操作历史；关闭后不留存任何会话内容。</li>
+  <li>电脑端读取本机 AI 编程工具（如 Claude Code、Codex、WorkBuddy 等）的会话状态，仅用于在你手机上显示「运行中 / 等待确认 / 已完成」并触发对应的按键，读取范围限于本机，不外发。</li>
+</ul>
+
+<h2>四、第三方</h2>
+<p>App 内不含任何第三方广告、统计、推送或数据分析 SDK。若你通过 App Store 购买付费功能，支付与订阅由 Apple 处理，适用 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>，我们不接触你的支付信息。</p>
+
+<h2>五、未成年人</h2>
+<p>本 App 为开发者工具，不面向 14 周岁以下儿童，也不会有意收集儿童信息。</p>
+
+<h2>六、你的权利</h2>
+<p>由于我们不持有你的任何数据，删除 App 即等于删除全部相关内容。如你对数据处理有疑问，可通过下方邮箱联系我们。</p>
+
+<h2>七、政策更新</h2>
+<p>若未来版本新增需要联网或收集数据的功能，我们会在本页更新并标注新的生效日期，同时在 App 更新说明中提示。</p>
+
+<h2>八、联系我们</h2>
+<p>邮箱：<a href="mailto:support@keydesk.cn">support@keydesk.cn</a><br>
+我们会在 7 个工作日内回复。</p>
+
+<footer>KeyDesk · 隐私政策</footer>
+
+</body>
+</html>

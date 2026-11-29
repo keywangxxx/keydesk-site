@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KeyDesk 技术支持</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; max-width: 720px; padding: 40px 22px 80px;
+    font: 16px/1.75 -apple-system, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1a; background: #fff;
+  }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: .5px; }
+  .meta { color: #888; font-size: 13px; margin-bottom: 32px; }
+  h2 { font-size: 18px; margin: 34px 0 10px; padding-top: 8px; border-top: 1px solid #eee; }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  p, li { margin: 8px 0; }
+  ol, ul { padding-left: 22px; }
+  code { background: #f4f4f4; padding: 1px 5px; border-radius: 4px; font-size: 90%; }
+  .card { background: #f7f7f7; border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+  footer { margin-top: 48px; color: #999; font-size: 13px; }
+  a { color: inherit; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #111; }
+    h2 { border-color: #2a2a2a; }
+    code { background: #222; }
+    .card { background: #191919; }
+  }
+</style>
+</head>
+<body>
+
+<h1>KeyDesk 技术支持</h1>
+<div class="meta">手机替代 vibe coding 键盘 · 触控板、按键面板与 AI 编程状态查看</div>
+
+<div class="card">
+ <strong>需要帮助？</strong> 邮件 <a href="mailto:support@keydesk.cn">support@keydesk.cn</a>，请附上 iPhone 型号、iOS 版本和问题截图，我们会在 7 个工作日内回复。
+</div>
+
+<h2>快速开始</h2>
+<ol>
+  <li>在 Mac 上安装并打开 KeyDesk 桌面端，界面会显示一个配对二维码。</li>
+  <li>iPhone 与 Mac 连接到<strong>同一个 Wi-Fi</strong>（不能一个用 Wi-Fi、一个用手机热点）。</li>
+  <li>iPhone 打开 KeyDesk，点「扫码配对」，扫描 Mac 上的二维码。</li>
+  <li>首次连接时系统会询问「是否允许查找并连接本地网络设备」，请选择「允许」。</li>
+</ol>
+
+<h2>常见问题</h2>
+
+<h3>1. 手机一直显示「正在搜索电脑」</h3>
+<ul>
+  <li>确认两台设备在同一 Wi-Fi，且该 Wi-Fi <strong>没有开启「AP 隔离」</strong>（部分路由器和公共网络默认开启，会禁止设备互访）。</li>
+  <li>到「设置 → KeyDesk」确认「本地网络」开关是打开的。</li>
+  <li>Mac 端防火墙若开启，请在「系统设置 → 网络 → 防火墙 → 选项」中允许 KeyDesk 接受传入连接。</li>
+  <li>公司或酒店网络通常会阻断局域网互访，可改用手机热点让 Mac 连接。</li>
+</ul>
+
+<h3>2. 按键没反应，或延迟明显</h3>
+<ul>
+  <li>先在 Mac 上确认 KeyDesk 桌面端仍在运行，且没有处于休眠。</li>
+  <li>信号弱会明显增加延迟，尽量让两台设备靠近同一路由器。</li>
+  <li>若使用 2.4G 频段且周围设备较多，切换到 5G 频段通常更稳定。</li>
+</ul>
+
+<h3>3. 看不到 AI 编程的会话状态</h3>
+<ul>
+  <li>该功能需要 Mac 端对应的工具正在运行，且会话文件可读。</li>
+  <li>首次使用可能需要在 macOS 的「隐私与安全性 → 完全磁盘访问权限」中为 KeyDesk 授权。</li>
+  <li>若仍不显示，请重启 Mac 端 KeyDesk 后重试。</li>
+</ul>
+
+<h3>4. 换了 Wi-Fi 或路由器后连不上</h3>
+<p>配对信息与网络环境绑定。请在 Mac 端重新显示二维码，手机上重新扫码配对即可。</p>
+
+<h3>5. 是否需要订阅？</h3>
+<p>一次性买断，无订阅、无账号。后续版本的功能更新不额外收费。</p>
+
+<h3>6. 数据会上传到云端吗？</h3>
+<p>不会。所有通信只发生在你的手机和电脑之间，详见<a href="./privacy.html">隐私政策</a>。</p>
+
+<h2>反馈与建议</h2>
+<p>功能建议、兼容性问题、使用中遇到的 bug，都欢迎发到 <a href="mailto:support@keydesk.cn">support@keydesk.cn</a>。如果方便，请说明你用的 AI 编程工具（Claude Code、Codex、Cursor 等）与 macOS 版本，能帮我们更快定位问题。</p>
+
+<footer>KeyDesk · <a href="./privacy.html">隐私政策</a></footer>
+
+</body>
+</html>
