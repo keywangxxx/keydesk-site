@@ -36,12 +36,13 @@
   .shot { flex: 1; max-width: 250px; margin: 0; }
   .shot img { width: 100%; height: auto; display:block; border-radius: 28px; border: 1px solid var(--border); box-shadow: 0 24px 48px -20px rgba(0,0,0,.35); }
   .shot figcaption { text-align:center; font-size: 13px; color: var(--sub); margin-top: 12px; }
-  .shot.wide { flex: 1 1 100%; max-width: 560px; margin: 0 auto; }
-  .shot.wide img { border-radius: 18px; box-shadow: 0 20px 40px -22px rgba(0,0,0,.35); }
+  .shot.wide { flex: 0 0 100%; max-width: none; text-align: center; }
+  .shot.wide img { width: 100%; max-width: 560px; border-radius: 18px; box-shadow: 0 20px 40px -22px rgba(0,0,0,.35); }
   @media (max-width: 720px) {
     .shots { gap: 14px; }
     .shot { flex: 1 1 calc(50% - 7px); max-width: calc(50% - 7px); }
-    .shot.wide { flex: 1 1 100%; max-width: 100%; }
+    .shot.wide { flex: 0 0 100%; max-width: none; }
+    .shot.wide img { max-width: 100%; }
     .shot img { border-radius: 20px; }
     .shot.wide img { border-radius: 14px; }
   }
